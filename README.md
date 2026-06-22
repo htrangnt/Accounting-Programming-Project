@@ -2,10 +2,7 @@
 
 ## Giới thiệu
 Dự án được thực hiện trong học phần Lập trình Kế toán Nâng cao nhằm xây dựng hệ thống quản lý bán hàng mô phỏng quy trình hoạt động của Bách Hóa Xanh.
-
 Ứng dụng được phát triển bằng C# WinForms kết hợp SQL Server, hỗ trợ quản lý hàng hóa, khách hàng, nhân viên, hóa đơn, bill bán hàng và phân quyền người dùng.
-
----
 
 ## Mục tiêu dự án
 
@@ -16,7 +13,6 @@ Dự án được thực hiện trong học phần Lập trình Kế toán Nâng
 - Áp dụng xử lý ràng buộc toàn vẹn dữ liệu (RBTV).
 - Xây dựng hệ thống đăng nhập và phân quyền.
 
----
 
 ## Công nghệ sử dụng
 
@@ -25,8 +21,6 @@ Dự án được thực hiện trong học phần Lập trình Kế toán Nâng
 - .NET Framework
 - SQL Server
 - Visual Studio
-
----
 
 ## Chức năng chính
 
@@ -84,7 +78,6 @@ Bill → Thanh toán → Invoice
 - Bill dùng để kiểm tra hàng hóa và tổng tiền.
 - Invoice được phát hành sau khi khách hàng hoàn tất thanh toán.
 
----
 
 ## Cơ sở dữ liệu
 
@@ -99,7 +92,6 @@ Các nhóm dữ liệu chính:
 - Thuế VAT
 - Tài khoản và phân quyền
 
----
 
 ## Kết quả đạt được
 
@@ -108,12 +100,3 @@ Các nhóm dữ liệu chính:
 - Xây dựng quy trình lập Bill và xuất Hóa đơn.
 - Áp dụng RBTV trong xử lý dữ liệu.
 - Hoàn thiện chức năng đăng nhập và phân quyền người dùng.
-
----
-
-## Tác giả
-
-**Nguyễn Thị Hồng Trang**  
-MSSV: 2321004105
-
-Trường Đại học Tài chính – Marketing (UFM)
