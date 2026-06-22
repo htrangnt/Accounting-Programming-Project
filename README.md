@@ -1,7 +1,7 @@
 # Accounting-Programming-Project
 
 ## Giới thiệu
-Dự án được thực hiện trong học phần Lập trình Kế toán Nâng cao nhằm xây dựng hệ thống quản lý bán hàng mô phỏng quy trình hoạt động của Bách Hóa Xanh.
+Dự án được thực hiện trong học phần Lập trình Kế toán Cơ bản và Nâng cao nhằm xây dựng hệ thống quản lý bán hàng mô phỏng quy trình hoạt động của Bách Hóa Xanh.
 Ứng dụng được phát triển bằng C# WinForms kết hợp SQL Server, hỗ trợ quản lý hàng hóa, khách hàng, nhân viên, hóa đơn, bill bán hàng và phân quyền người dùng.
 
 ## Mục tiêu dự án
